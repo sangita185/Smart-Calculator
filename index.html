@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova — Smart Calculator</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><div class="logo">✦</div><div><h1>Nova Calculator</h1><p>Numbers, made simple.</p></div><span class="tag">SMART MODE</span></header>
+    <section class="calculator">
+      <div class="screen"><div id="history" class="history">Ready when you are</div><div id="display" class="display">0</div></div>
+      <div class="keys">
+        <button class="utility" data-action="clear">AC</button><button class="utility" data-action="delete">⌫</button><button class="utility" data-value="%">%</button><button class="operator" data-value="/">÷</button>
+        <button data-value="7">7</button><button data-value="8">8</button><button data-value="9">9</button><button class="operator" data-value="*">×</button>
+        <button data-value="4">4</button><button data-value="5">5</button><button data-value="6">6</button><button class="operator" data-value="-">−</button>
+        <button data-value="1">1</button><button data-value="2">2</button><button data-value="3">3</button><button class="operator" data-value="+">+</button>
+        <button class="zero" data-value="0">0</button><button data-value=".">.</button><button class="equals" data-action="equals">=</button>
+      </div>
+    </section>
+    <section class="assistant"><div class="assistant-title"><span>✧</span><div><h2>Quick explain</h2><p>Ask for a calculation in plain language.</p></div></div>
+      <form id="askForm"><input id="question" placeholder="Try: 15 percent of 240" autocomplete="off"><button>Ask</button></form>
+      <p id="answer" class="answer">I can calculate percentages, add, subtract, multiply and divide.</p>
+    </section>
+    <footer>Made with curiosity by Sangita · Smart mode runs locally in your browser</footer>
+  </main><script src="script.js"></script>
+</body></html>
